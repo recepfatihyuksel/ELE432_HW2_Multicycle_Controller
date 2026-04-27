@@ -1,0 +1,5 @@
+1 7 maindec 4 fast 29 C:/FPGA_Works/Homework 2/work 0 0 131072 0 220 0
+1 6 aludec 4 fast 29 C:/FPGA_Works/Homework 2/work 0 0 0 0 48 0
+1 8 instrdec 4 fast 29 C:/FPGA_Works/Homework 2/work 0 0 0 0 23 0
+1 10 controller 4 fast 29 C:/FPGA_Works/Homework 2/work 0 0 131072 0 355 0
+1 9 testbench 4 fast 29 C:/FPGA_Works/Homework 2/work 0 0 131072 0 579 0

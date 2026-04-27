@@ -1,0 +1,358 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do Hw2_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'C:/altera/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying C:/altera/25.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/FPGA_Works/Homework\ 2 {C:/FPGA_Works/Homework 2/controller.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:33:31 on Apr 20,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/FPGA_Works/Homework 2" C:/FPGA_Works/Homework 2/controller.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module controller
+# 
+# Top level modules:
+# 	controller
+# End time: 12:33:31 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/FPGA_Works/Homework\ 2 {C:/FPGA_Works/Homework 2/maindec.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:33:31 on Apr 20,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/FPGA_Works/Homework 2" C:/FPGA_Works/Homework 2/maindec.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module maindec
+# 
+# Top level modules:
+# 	maindec
+# End time: 12:33:31 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/FPGA_Works/Homework\ 2 {C:/FPGA_Works/Homework 2/aludec.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:33:31 on Apr 20,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/FPGA_Works/Homework 2" C:/FPGA_Works/Homework 2/aludec.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module aludec
+# 
+# Top level modules:
+# 	aludec
+# End time: 12:33:31 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/FPGA_Works/Homework\ 2 {C:/FPGA_Works/Homework 2/instrdec.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:33:32 on Apr 20,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/FPGA_Works/Homework 2" C:/FPGA_Works/Homework 2/instrdec.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module instrdec
+# 
+# Top level modules:
+# 	instrdec
+# End time: 12:33:32 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+C:/FPGA_Works/Homework\ 2 {C:/FPGA_Works/Homework 2/controller_testbench.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:33:34 on Apr 20,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/FPGA_Works/Homework 2" C:/FPGA_Works/Homework 2/controller_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 12:33:34 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  controller_testbench
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./Hw2_run_msim_rtl_verilog.do PAUSED at line 15
+cd "C:/FPGA_Works/Homework 2"
+# reading modelsim.ini
+pwd
+# C:/FPGA_Works/Homework 2
+dir
+#  Volume in drive C is OS
+#  Volume Serial Number is BAFB-BBCE
+# 
+#  Directory of C:\FPGA_Works\Homework 2
+# 
+# 20.04.2026  12:33    <DIR>          .
+# 20.04.2026  11:30    <DIR>          ..
+# 20.04.2026  11:41             1.013 aludec.sv
+# 20.04.2026  11:40             1.286 controller.sv
+# 20.04.2026  09:21             4.414 controller.tv
+# 20.04.2026  09:21             3.112 controller_testbench.sv
+# 20.04.2026  12:33    <DIR>          db
+# 20.04.2026  11:39             1.366 Hw2.qpf
+# 20.04.2026  12:32             4.390 Hw2.qsf
+# 20.04.2026  11:44                 0 Hw2_description.txt
+# 20.04.2026  12:33             1.056 Hw2_nativelink_simulation.rpt
+# 20.04.2026  11:44    <DIR>          incremental_db
+# 20.04.2026  11:41               444 instrdec.sv
+# 20.04.2026  12:24             4.611 maindec.sv
+# 20.04.2026  11:40             4.640 maindec.sv.bak
+# 20.04.2026  12:18           101.366 modelsim.ini
+# 20.04.2026  11:44    <DIR>          output_files
+# 20.04.2026  11:47    <DIR>          simulation
+# 20.04.2026  12:25            49.152 vsim.wlf
+# 20.04.2026  12:26    <DIR>          work
+#               13 File(s)        176.850 bytes
+#                7 Dir(s)  116.518.060.032 bytes free
+quit -sim
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap work work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work work 
+# ** Note: (vmap-220) 'modelsim.ini' is used as the ini file.
+# Modifying modelsim.ini
+vlog controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:34:16 on Apr 20,2026
+# vlog -reportprogress 300 controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module controller
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module instrdec
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 12:34:16 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.testbench
+add wave sim:/testbench/clk
+add wave sim:/testbench/reset
+add wave sim:/testbench/op
+add wave sim:/testbench/funct3
+add wave sim:/testbench/funct7b5
+add wave sim:/testbench/Zero
+add wave sim:/testbench/ImmSrc
+add wave sim:/testbench/ALUSrcA
+add wave sim:/testbench/ALUSrcB
+add wave sim:/testbench/ResultSrc
+add wave sim:/testbench/AdrSrc
+add wave sim:/testbench/ALUControl
+add wave sim:/testbench/IRWrite
+add wave sim:/testbench/PCWrite
+add wave sim:/testbench/RegWrite
+add wave sim:/testbench/MemWrite
+add wave sim:/testbench/vectornum
+add wave sim:/testbench/errors
+add wave sim:/testbench/dut/*
+add wave sim:/testbench/dut/md/*
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+examine sim:/testbench/vectornum
+# 32'h00000028
+examine sim:/testbench/errors
+# 32'h00000014
+cd "C:/FPGA_Works/Homework 2"
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap work work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work work 
+# ** Note: (vmap-220) 'modelsim.ini' is used as the ini file.
+# Modifying modelsim.ini
+vlog controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:34:55 on Apr 20,2026
+# vlog -reportprogress 300 controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module controller
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module instrdec
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 12:34:55 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.testbench
+add wave sim:/testbench/clk
+add wave sim:/testbench/reset
+add wave sim:/testbench/op
+add wave sim:/testbench/funct3
+add wave sim:/testbench/funct7b5
+add wave sim:/testbench/Zero
+add wave sim:/testbench/ImmSrc
+add wave sim:/testbench/ALUSrcA
+add wave sim:/testbench/ALUSrcB
+add wave sim:/testbench/ResultSrc
+add wave sim:/testbench/AdrSrc
+add wave sim:/testbench/ALUControl
+add wave sim:/testbench/IRWrite
+add wave sim:/testbench/PCWrite
+add wave sim:/testbench/RegWrite
+add wave sim:/testbench/MemWrite
+add wave sim:/testbench/vectornum
+add wave sim:/testbench/errors
+add wave sim:/testbench/dut/*
+add wave sim:/testbench/dut/md/*
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+examine sim:/testbench/vectornum
+# 32'h00000028
+examine sim:/testbench/errors
+# 32'h00000014
+cd "C:/FPGA_Works/Homework 2"
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+vlog controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:38:52 on Apr 20,2026
+# vlog -reportprogress 300 controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module controller
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module instrdec
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 12:38:52 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.testbench
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+examine sim:/testbench/vectornum
+# 32'h00000028
+examine sim:/testbench/errors
+# 32'h00000000
+cd "C:/FPGA_Works/Homework 2"
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap work work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work work 
+# ** Note: (vmap-220) 'modelsim.ini' is used as the ini file.
+# Modifying modelsim.ini
+vlog controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 12:39:27 on Apr 20,2026
+# vlog -reportprogress 300 controller.sv maindec.sv aludec.sv instrdec.sv controller_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module controller
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module instrdec
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 12:39:27 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.testbench
+add wave sim:/testbench/clk
+add wave sim:/testbench/reset
+add wave sim:/testbench/op
+add wave sim:/testbench/funct3
+add wave sim:/testbench/funct7b5
+add wave sim:/testbench/Zero
+add wave sim:/testbench/ImmSrc
+add wave sim:/testbench/ALUSrcA
+add wave sim:/testbench/ALUSrcB
+add wave sim:/testbench/ResultSrc
+add wave sim:/testbench/AdrSrc
+add wave sim:/testbench/ALUControl
+add wave sim:/testbench/IRWrite
+add wave sim:/testbench/PCWrite
+add wave sim:/testbench/RegWrite
+add wave sim:/testbench/MemWrite
+add wave sim:/testbench/vectornum
+add wave sim:/testbench/errors
+add wave sim:/testbench/dut/*
+add wave sim:/testbench/dut/md/*
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+examine sim:/testbench/vectornum
+# 32'h00000028
+examine sim:/testbench/errors
+# 32'h00000000
+vsim -voptargs=+acc work.testbench
+delete wave *
+add wave -divider CLOCK_AND_TEST
+add wave sim:/testbench/clk
+add wave sim:/testbench/reset
+add wave sim:/testbench/vectornum
+add wave sim:/testbench/errors
+
+add wave -divider INSTRUCTION_FIELDS
+add wave sim:/testbench/op
+add wave sim:/testbench/funct3
+add wave sim:/testbench/funct7b5
+add wave sim:/testbench/Zero
+
+add wave -divider FSM
+add wave sim:/testbench/dut/md/state
+add wave sim:/testbench/dut/md/nextstate
+
+add wave -divider CONTROL_OUTPUTS
+add wave sim:/testbench/ImmSrc
+add wave sim:/testbench/ALUSrcA
+add wave sim:/testbench/ALUSrcB
+add wave sim:/testbench/ResultSrc
+add wave sim:/testbench/AdrSrc
+add wave sim:/testbench/ALUControl
+add wave sim:/testbench/IRWrite
+add wave sim:/testbench/PCWrite
+add wave sim:/testbench/RegWrite
+add wave sim:/testbench/MemWrite
+restart -f
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+delete wave *
+add wave sim:/testbench/clk
+add wave sim:/testbench/op
+add wave sim:/testbench/dut/md/state
+add wave sim:/testbench/IRWrite
+add wave sim:/testbench/PCWrite
+add wave sim:/testbench/RegWrite
+add wave sim:/testbench/MemWrite
+add wave sim:/testbench/vectornum
+add wave sim:/testbench/errors
+restart -f
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+restart -f
+run -all
+# Break in Module testbench at controller_testbench.sv line 81
+examine sim:/testbench/vectornum
+# 32'h00000028
+examine sim:/testbench/errors
+# 32'h00000000
